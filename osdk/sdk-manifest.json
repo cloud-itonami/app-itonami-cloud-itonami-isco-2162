@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-216-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco2162",
+  "ontologySha256": "babe3f308975556fe9eedaf41b7ea02d16cb535f3b88279689a90a83d42e95cf",
+  "ontologyMetadataSha256": "bd7bee4521a05e7f1e855053e78529174f35643dc90863bdc9860ef1cde2acaa",
+  "sdkTreeSha256": "714b229a6edd2b2453f4cd3d52e45b90c6eac5d9ce2dbf1edbdfabd9f2629d2f",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "2f9e82c2fd9e7b38becf9c0d6f1adfb5fa7f7cfa146285ac6d445ffd95c2e90d"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "6cf4f73abb38c2e9ca4f2f6cfb2267d37bc0f27fbecd8f6ae53be2c55140d272"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "bac7bc1191286423b281ea62c0da9055e2f40a15f6b25f0d50bf318cf8d88e45"
+    },
+    {
+      "path": "sdk/ontology/actions/applyProfessionalSeal.ts",
+      "sha256": "8d6d418d82dce140682f6ee6420daf6b7a265a892bc4e456d7cab81e6b7ce13c"
+    },
+    {
+      "path": "sdk/ontology/actions/generateDesignConcept.ts",
+      "sha256": "bf1112c1fbff8f9b0e36efd54fbfaf2f66d12ff1fb503fca4e6423afaad7f96e"
+    },
+    {
+      "path": "sdk/ontology/actions/recordGovernorDecision.ts",
+      "sha256": "abe7850efacdcfbe40804593e3307cc5bf0d071acfa7c95aff76d7c74f7ee2a1"
+    },
+    {
+      "path": "sdk/ontology/actions/submitComplianceCheck.ts",
+      "sha256": "9e57e2155d7fe5e7784914c00ea07b8ddb442acbd03f0e85da18d8f6d2776447"
+    },
+    {
+      "path": "sdk/ontology/actions/updateMaterialSpecification.ts",
+      "sha256": "c9b32e62d92627d3d648350c28b33e42ed366f4b32e8c8ca0a16fd959856ca3a"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "89418bfc980c876cc1a7ad822261361310c887d2c2dddde0b43c2e0e5ef31d95"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "123142d9860824cf91c79c885528f3dfbf28e601d7cf91825e60b623d81a846a"
+    },
+    {
+      "path": "sdk/ontology/objects/ComplianceAssessment.ts",
+      "sha256": "a796d9cdcc549f2cdb98775eb07dfe1d5d050c640de675061bc3f909e6728800"
+    },
+    {
+      "path": "sdk/ontology/objects/DesignConcept.ts",
+      "sha256": "9e4193398ff7c9e65bf7a77205d88a41ca2961e49d344ae286ce07567444169f"
+    },
+    {
+      "path": "sdk/ontology/objects/DesignProject.ts",
+      "sha256": "6b42b5ea08456bd06fd8329513df32af9679ef137e746105194330d7e747b269"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "551e324e3d283a7868fd973988af6eb9b2072711ce965363a5ad54bb647baafb"
+    },
+    {
+      "path": "sdk/ontology/objects/MaterialSpecification.ts",
+      "sha256": "54980c63da226e1259d958a3226dda2cf21e19fa97397cc090d5d8e4083db06b"
+    },
+    {
+      "path": "sdk/ontology/objects/ProfessionalSeal.ts",
+      "sha256": "e54318344268dcf089feed6fe4a1f34565f635c772786ebfe420e47f004d54c7"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
