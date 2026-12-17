@@ -1,8 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { DesignConcept } from './DesignConcept.js';
-import type { ComplianceAssessment } from './ComplianceAssessment.js';
+import type { Isco2162SchemeEntry } from './Isco2162SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -16,34 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace DesignProject {
+export namespace Isco2162Receipt {
   export type PropertyKeys =
-    | 'budgetEstimate'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isActive'
-    | 'projectName'
-    | 'projectPhase'
-    | 'siteAddress'
-    | 'startDate'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly assessmentRecords: ComplianceAssessment.ObjectSet;
-    readonly conceptRecords: DesignConcept.ObjectSet;
+    readonly schemeEntry: $SingleLinkAccessor<Isco2162SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'BudgetEstimate'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly budgetEstimate: $PropType['double'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -59,12 +58,6 @@ export namespace DesignProject {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -77,33 +70,39 @@ export namespace DesignProject {
     /**
      *   property status: active
      *
-     *   display name: 'IsActive'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isActive: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ProjectName'
+     *   display name: 'ReceiptId'
      */
-    readonly projectName: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'ProjectPhase'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly projectPhase: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'SiteAddress'
+     *   display name: 'RootCid'
      */
-    readonly siteAddress: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'StartDate'
+     *   display name: 'SchemeEntryId'
      */
-    readonly startDate: $PropType['timestamp'] | undefined;
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -116,38 +115,44 @@ export namespace DesignProject {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<DesignProject, DesignProject.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco2162Receipt, Isco2162Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof DesignProject.Props = keyof DesignProject.Props,
-  > = $Osdk.Instance<DesignProject, OPTIONS, K>;
+    K extends keyof Isco2162Receipt.Props = keyof Isco2162Receipt.Props,
+  > = $Osdk.Instance<Isco2162Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof DesignProject.Props = keyof DesignProject.Props,
+    K extends keyof Isco2162Receipt.Props = keyof Isco2162Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface DesignProject extends $ObjectTypeDefinition {
+export interface Isco2162Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'DesignProject';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco2162Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: DesignProject.ObjectSet;
-    props: DesignProject.Props;
-    linksType: DesignProject.Links;
-    strictProps: DesignProject.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'DesignProject';
-    description: 'A landscape architecture engagement managed by the practice, encompassing site analysis, concept development, and final design deliverables.';
-    displayName: 'Design Project';
+    objectSet: Isco2162Receipt.ObjectSet;
+    props: Isco2162Receipt.Props;
+    linksType: Isco2162Receipt.Links;
+    strictProps: Isco2162Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isco2162Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISCO-2162.';
+    displayName: 'ISCO-2162 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -155,25 +160,24 @@ export interface DesignProject extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      assessmentRecords: $ObjectMetadata.Link<ComplianceAssessment, true>;
-      conceptRecords: $ObjectMetadata.Link<DesignConcept, true>;
+      schemeEntry: $ObjectMetadata.Link<Isco2162SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'BudgetEstimate'
+       *   display name: 'CanonicalTargetId'
        */
-      budgetEstimate: $PropertyDef<'double', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -189,12 +193,6 @@ export interface DesignProject extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -207,33 +205,39 @@ export interface DesignProject extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsActive'
+       *   display name: 'OntologyVerificationState'
        */
-      isActive: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ProjectName'
+       *   display name: 'ReceiptId'
        */
-      projectName: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ProjectPhase'
+       *   display name: 'RepositoryAnchorId'
        */
-      projectPhase: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SiteAddress'
+       *   display name: 'RootCid'
        */
-      siteAddress: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'StartDate'
+       *   display name: 'SchemeEntryId'
        */
-      startDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -246,22 +250,28 @@ export interface DesignProject extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.DesignProject';
+    rid: 'ri.Isco2162Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const DesignProject = {
+export const Isco2162Receipt = {
   type: 'object',
-  apiName: 'DesignProject',
+  apiName: 'Isco2162Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.DesignProject',
+    rid: 'ri.Isco2162Receipt',
   },
-} satisfies DesignProject & { internalDoNotUseMetadata: { rid: string } } as DesignProject;
+} satisfies Isco2162Receipt & { internalDoNotUseMetadata: { rid: string } } as Isco2162Receipt;
