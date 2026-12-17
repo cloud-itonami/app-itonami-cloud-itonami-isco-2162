@@ -1,6 +1,6 @@
-export { ComplianceAssessment } from './objects/ComplianceAssessment.js';
-export { DesignConcept } from './objects/DesignConcept.js';
-export { DesignProject } from './objects/DesignProject.js';
-export { GovernorDecision } from './objects/GovernorDecision.js';
-export { MaterialSpecification } from './objects/MaterialSpecification.js';
-export { ProfessionalSeal } from './objects/ProfessionalSeal.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco2162ConceptNode } from './objects/Isco2162ConceptNode.js';
+export { Isco2162CrosswalkEdge } from './objects/Isco2162CrosswalkEdge.js';
+export { Isco2162Receipt } from './objects/Isco2162Receipt.js';
+export { Isco2162SchemeEntry } from './objects/Isco2162SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
